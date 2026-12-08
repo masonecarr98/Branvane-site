@@ -102,6 +102,26 @@ section{padding:clamp(72px,9vw,120px) 0}
 .plan li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative;font-size:16px}
 .plan li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
 .plan .btn{justify-content:center}
+.plan-pick{cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+.plan.plan-pick:hover{border-color:var(--ink);transform:translateY(-2px)}
+.plan .btn{pointer-events:none}
+.sel-badge{display:none;position:absolute;top:-13px;right:24px;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:3px}
+.plan{position:relative}
+.plan.is-sel{border:2px solid var(--red);box-shadow:0 0 0 4px rgba(200,55,30,.14),0 18px 40px -18px rgba(21,19,18,.35);transform:translateY(-4px)}
+.plan.is-sel .sel-badge{display:block}
+.plan.is-sel .btn{background:var(--red);border-color:var(--red);color:#fff}
+.plan.hot.is-sel::before{display:none}
+.founding{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1.5px dashed var(--red);border-radius:6px;padding:18px 22px;margin-bottom:28px}
+.founding:hover{border-style:solid}
+.founding .f-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 10px;border-radius:3px}
+.founding .f-main{flex:1;min-width:240px;font-size:17px}
+.founding .f-cta{font-weight:700;color:var(--red)}
+.founding.is-sel{border:2px solid var(--red);background:#fff3ef;box-shadow:0 0 0 4px rgba(200,55,30,.14)}
+.founding.is-sel .f-cta::before{content:"✓ "}
+.founding.is-sel .f-cta{color:var(--ink)}
+.picked{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding:16px 20px;background:var(--ink);color:var(--bg);border-radius:6px;font-size:17px}
+.picked[hidden]{display:none}
+.cselect{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:4px;background:#fff;font:inherit;font-size:16px;color:var(--ink)}
 .note{margin-top:28px;color:var(--mut);font-size:15px;max-width:760px}
 @media(max-width:960px){.plans{grid-template-columns:1fr;max-width:560px}}
 
@@ -209,7 +229,7 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
     <div>
       <p class="eyebrow">Marketing &amp; brand scaling firm</p>
       <h1 style="margin-top:18px">Point your brand toward <em>growth.</em></h1>
-      <p class="lede">Brandvane runs paid acquisition, creative, web design, email and conversion as one system, so every dollar you spend is pulling in the same direction. Our pricing is built so we do well when you do.</p>
+      <p class="lede">Brandvane runs paid acquisition, creative, web design, email and conversion as one system, so every dollar you spend is pulling in the same direction. One monthly price, with your ad spend included.</p>
       <div class="cta">
         <a class="btn p" href="#audit">Get a free growth audit →</a>
         <a class="btn" href="#pricing">See pricing</a>
@@ -273,74 +293,94 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
 <section id="pricing">
   <div class="wrap">
     <div class="sec-hd">
-      <div><p class="eyebrow">Pricing</p><h2>Simple plans. Aligned incentives.</h2></div>
-      <p class="lede">Pick the stage you're at. Scale and Partner plans include a performance share, so a bigger part of our fee depends on the results we deliver.</p>
+      <div><p class="eyebrow">Pricing</p><h2>One price. Ads included.</h2></div>
+      <p class="lede">No separate ad bills and no surprise invoices from Meta or Google. You pay one monthly price, and we run and pay for your ads from it. Pick a plan to get started.</p>
     </div>
-    <div class="plans">
-      <div class="plan">
-        <h3>Launch</h3>
-        <p class="for">For brands getting paid ads off the ground or fixing an account that isn't working.</p>
-        <p class="price">$1,500<small> /mo</small></p>
-        <p class="perf">&nbsp;</p>
+
+    <button type="button" class="founding plan-pick" data-plan="Founding client offer" aria-pressed="false">
+      <span class="f-tag">Founding client offer</span>
+      <span class="f-main"><b>$997/mo</b> for your first 90 days, with <b>$400 in ads included</b>. Open to our first 3 clients.</span>
+      <span class="f-cta">Select →</span>
+    </button>
+
+    <div class="plans" role="group" aria-label="Choose a plan">
+      <div class="plan plan-pick" data-plan="Starter" role="button" tabindex="0" aria-pressed="false">
+        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
+        <h3>Starter</h3>
+        <p class="for">For local businesses and brands getting ads off the ground.</p>
+        <p class="price">$1,250<small> /mo</small></p>
+        <p class="perf">Includes $500 in ad spend</p>
         <ul>
           <li>One ad platform (Meta or Google)</li>
-          <li>Account setup and tracking</li>
-          <li>New ad creative every month</li>
+          <li>Account, page and tracking setup</li>
+          <li>4 new ad creatives every month</li>
           <li>Weekly testing</li>
           <li>Monthly report and call</li>
         </ul>
-        <a class="btn" href="#audit">Start with an audit</a>
+        <span class="btn">Choose Starter</span>
       </div>
-      <div class="plan hot">
-        <h3>Scale</h3>
-        <p class="for">For brands with proven ads that want to grow spend profitably across channels.</p>
-        <p class="price">$3,000<small> /mo</small></p>
-        <p class="perf">+ 10% of ad spend above $15k/mo</p>
+      <div class="plan plan-pick hot" data-plan="Growth" role="button" tabindex="0" aria-pressed="false">
+        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
+        <h3>Growth</h3>
+        <p class="for">For businesses with a proven offer that want more customers every month.</p>
+        <p class="price">$2,250<small> /mo</small></p>
+        <p class="perf">Includes $1,000 in ad spend</p>
         <ul>
-          <li>Meta, Google and TikTok</li>
-          <li>Weekly creative testing</li>
-          <li>Landing page improvements</li>
+          <li>Meta and Google</li>
+          <li>8 new ad creatives every month</li>
           <li>Email flows set up and managed</li>
+          <li>Landing page improvements</li>
           <li>Weekly update, monthly strategy call</li>
         </ul>
-        <a class="btn p" href="#audit">Start with an audit</a>
+        <span class="btn">Choose Growth</span>
       </div>
-      <div class="plan">
-        <h3>Partner</h3>
-        <p class="for">For brands that want a growth partner paid largely on the revenue we help add.</p>
-        <p class="price">$2,500<small> /mo</small></p>
-        <p class="perf">+ 5% of revenue above your baseline</p>
+      <div class="plan plan-pick" data-plan="Scale" role="button" tabindex="0" aria-pressed="false">
+        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
+        <h3>Scale</h3>
+        <p class="for">For established brands ready to grow across every channel.</p>
+        <p class="price">$3,950<small> /mo</small></p>
+        <p class="perf">Includes $2,000 in ad spend</p>
         <ul>
-          <li>Everything in Scale</li>
-          <li>Full-funnel strategy and offers</li>
-          <li>Conversion and checkout work</li>
-          <li>Retention and repeat-purchase plan</li>
-          <li>Direct line to the founder</li>
+          <li>Meta, Google and TikTok</li>
+          <li>12+ new ad creatives every month</li>
+          <li>Landing pages, email and retention</li>
+          <li>Conversion and offer testing</li>
+          <li>Weekly update, bi-weekly strategy call</li>
         </ul>
-        <a class="btn" href="#audit">Start with an audit</a>
+        <span class="btn">Choose Scale</span>
       </div>
     </div>
-    <p class="note">Ad spend is paid by you directly to the ad platforms and isn't part of our fee. For the Partner plan, we agree on your revenue baseline together before we start, using your own sales data.</p>
+
+    <div class="picked" id="picked" hidden>
+      <span>You picked <b id="pickedName"></b>.</span>
+      <a class="btn p" href="#audit">Continue with this plan →</a>
+    </div>
+
+    <p class="note">Your ads run from an ad account set up just for your business, with spend capped at your plan's budget. You keep ownership of your page, website and customer data, and every report shows exactly what was spent.</p>
 
     <div class="align">
       <div>
-        <p class="eyebrow">How performance pricing works</p>
-        <h3 style="margin-top:14px">We only earn more when you grow.</h3>
-        <p>On the Partner plan, your baseline is the revenue you were already making before we started. We earn 5% only on revenue above that line. If revenue doesn't grow, you pay the base fee and nothing more.</p>
-        <p>Move the slider to see how it works.</p>
+        <p class="eyebrow">Want to spend more on ads?</p>
+        <h3 style="margin-top:14px">Add budget any month.</h3>
+        <p>Every plan includes an ad budget. When you're ready to grow faster, add more and we pass it straight through to the ads, plus a 15% management fee on the extra. Move the slider to see your monthly total.</p>
       </div>
       <div class="calc" aria-live="polite">
-        <label for="base">Your monthly revenue today: <span id="bv"></span></label>
-        <input type="range" id="base" min="20000" max="300000" step="5000" value="60000">
-        <label for="grow" style="margin-top:18px">Monthly revenue after growth: <span id="gv"></span></label>
-        <input type="range" id="grow" min="20000" max="600000" step="5000" value="100000">
+        <label for="cplan">Plan</label>
+        <select id="cplan" class="cselect">
+          <option value="1250|500">Starter ($1,250, $500 ads included)</option>
+          <option value="2250|1000" selected>Growth ($2,250, $1,000 ads included)</option>
+          <option value="3950|2000">Scale ($3,950, $2,000 ads included)</option>
+        </select>
+        <label for="extra" style="margin-top:18px">Extra ad budget: <span id="ev"></span></label>
+        <input type="range" id="extra" min="0" max="10000" step="250" value="0">
         <div style="margin-top:18px">
-          <div class="row"><span>New revenue above baseline</span><b id="inc"></b></div>
-          <div class="row"><span>Base fee</span><b>$2,500</b></div>
-          <div class="row"><span>Performance share (5%)</span><b id="sh"></b></div>
-          <div class="row t"><span>Your monthly fee</span><b id="tot"></b></div>
+          <div class="row"><span>Plan price</span><b id="pp"></b></div>
+          <div class="row"><span>Extra ad budget</span><b id="xb"></b></div>
+          <div class="row"><span>Management fee on extra (15%)</span><b id="xf"></b></div>
+          <div class="row t"><span>Your monthly total</span><b id="tot"></b></div>
+          <div class="row"><span>Total going into ads</span><b id="ads"></b></div>
         </div>
-        <p class="tiny">Example only. Actual terms are agreed in writing before we start.</p>
+        <p class="tiny">Final terms are agreed in writing before we start.</p>
       </div>
     </div>
   </div>
@@ -388,8 +428,8 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
     <div class="faq">
       <details><summary>What's in the free growth audit?</summary><p>We look at your ads, website, offer and email, then send you a short written plan with the three biggest opportunities we see and what we'd do first. There's no cost and no obligation.</p></details>
       <details><summary>What kinds of businesses do you work with?</summary><p>Ecommerce and Shopify brands, local service businesses, and finance and trading education companies. If you sell something people want and you're ready to grow, we're happy to take a look.</p></details>
-      <details><summary>Who pays for the ads?</summary><p>You do, directly to Meta, Google or TikTok, using your own ad accounts. You keep full ownership of your accounts, data and creative.</p></details>
-      <details><summary>How does performance pricing work?</summary><p>On Scale, we add 10% of monthly ad spend above $15,000. On Partner, we add 5% of revenue above a baseline we agree on together from your own sales data before we start. If you don't grow past the baseline, there's no performance fee.</p></details>
+      <details><summary>Who pays for the ads?</summary><p>We do, out of your monthly price. Every plan includes an ad budget, so there are no separate bills from Meta, Google or TikTok. Your ads run from an ad account set up just for your business, and your reports show exactly what was spent.</p></details>
+      <details><summary>Can I spend more on ads?</summary><p>Yes. Add any amount of extra ad budget in a given month. We pass it straight through to your ads and add a 15% management fee on the extra only. You can raise or lower it month to month.</p></details><details><summary>Is there a long contract?</summary><p>Plans are billed monthly, at the start of each month. We'll agree the details in writing before we start, including how much notice either side gives to stop.</p></details>
       <details><summary>How fast can we launch?</summary><p>Most accounts launch within about two weeks of kickoff. That covers tracking, account access, creative and a full pre-launch checklist.</p></details>
       <details><summary>Can you build my website too?</summary><p>Yes. We design and build landing pages, local business sites and Shopify stores, and we can run the ads that send people to them. See web design pricing above.</p></details>
     </div>
@@ -431,6 +471,10 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
               <option>Paid ads</option><option>A new website</option><option>Email and retention</option><option>Full growth plan</option><option>Not sure yet</option>
             </select></label>
         </div>
+        <label class="fld"><span>Plan you're interested in</span>
+          <select name="plan" id="planSel">
+            <option>Not sure yet</option><option>Founding client offer</option><option>Starter</option><option>Growth</option><option>Scale</option><option>Website project</option>
+          </select></label>
         <label class="fld"><span>What would you like to grow? <small style="font-weight:400;color:var(--mut)">(optional)</small></span><textarea name="goals" placeholder="Example: we sell skincare on Shopify, spend about $5k/mo on Meta and want to double sales without losing money on ads."></textarea></label>
         <button class="btn p" type="submit">Request my free audit →</button>
         <p class="fine">We'll only use this to prepare your audit and reply to you. See our <a href="privacy.html">privacy policy</a>.</p>
@@ -464,12 +508,26 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
 <script>
 (function(){
   var f=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
-  var b=document.getElementById('base'),g=document.getElementById('grow');
-  function upd(){var bv=+b.value,gv=+g.value;if(gv<bv){g.value=bv;gv=bv}
-    var inc=Math.max(0,gv-bv),sh=inc*0.05;
-    document.getElementById('bv').textContent=f(bv);document.getElementById('gv').textContent=f(gv);
-    document.getElementById('inc').textContent=f(inc);document.getElementById('sh').textContent=f(sh);document.getElementById('tot').textContent=f(2500+sh)}
-  b.addEventListener('input',upd);g.addEventListener('input',upd);upd();
+  var cp=document.getElementById('cplan'),ex=document.getElementById('extra');
+  function upd(){var v=cp.value.split('|'),price=+v[0],incl=+v[1],x=+ex.value,fee=x*0.15;
+    document.getElementById('ev').textContent=f(x);document.getElementById('pp').textContent=f(price);
+    document.getElementById('xb').textContent=f(x);document.getElementById('xf').textContent=f(fee);
+    document.getElementById('tot').textContent=f(price+x+fee);document.getElementById('ads').textContent=f(incl+x)}
+  cp.addEventListener('change',upd);ex.addEventListener('input',upd);upd();
+
+  var picks=document.querySelectorAll('.plan-pick'),bar=document.getElementById('picked'),
+      nm=document.getElementById('pickedName'),sel=document.getElementById('planSel');
+  var calcMap={Starter:'1250|500',Growth:'2250|1000',Scale:'3950|2000'};
+  function choose(el){
+    picks.forEach(function(p){var on=p===el;p.classList.toggle('is-sel',on);p.setAttribute('aria-pressed',on?'true':'false')});
+    var name=el.getAttribute('data-plan');nm.textContent=name;bar.hidden=false;
+    if(sel)sel.value=name;
+    if(calcMap[name]){cp.value=calcMap[name];upd()}
+  }
+  picks.forEach(function(p){
+    p.addEventListener('click',function(){choose(p)});
+    p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(p)}});
+  });
   document.getElementById('yr').textContent=new Date().getFullYear();
 
   var form=document.getElementById('auditForm');
