@@ -4,226 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BrandVane | Marketing and brand scaling firm</title>
-<meta name="description" content="BrandVane is a marketing and brand scaling firm. Paid acquisition, creative, web design, email and conversion, run as one growth system, with pricing tied to results.">
+<meta name="description" content="BrandVane is a marketing and brand scaling firm. Paid acquisition, creative, web design, email and conversion, run as one growth system, with ad spend included in one monthly price.">
 <meta property="og:title" content="BrandVane | Marketing and brand scaling firm">
-<meta property="og:description" content="Paid acquisition, creative, web design, email and conversion, run as one growth system.">
+<meta property="og:description" content="BrandVane is a marketing and brand scaling firm. Paid acquisition, creative, web design, email and conversion, run as one growth system, with ad spend included in one monthly price.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brandvane.marketing/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23c8371e'/%3E%3Cpath d='M18.5 45.5 L42 22' stroke='%23fff' stroke-width='4.4' stroke-linecap='round'/%3E%3Cpath d='M49.5 14.5 L46.4 28.4 L35.6 17.6 Z' fill='%23fff'/%3E%3Cpath d='M22.4 44.6 L19.4 41.6 L9.6 45.6 L13.2 49.2 L18.4 54.4 Z' fill='%23fff'/%3E%3Ccircle cx='31' cy='33' r='3.3' fill='%23c8371e' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/schibsted-grotesk@5/900.css">
-<style>
-:root{--bg:#efebe5;--paper:#fbf9f6;--ink:#151312;--mut:#5f5a54;--line:#d6d0c8;--red:#c8371e;--red2:#a92c17;--dark:#171513;--max:1160px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-img,svg{display:block}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 max(5vw,20px)}
-h1,h2,h3{line-height:1.05;letter-spacing:-.025em;margin:0}
-h2{font-size:clamp(34px,4.6vw,56px);font-weight:900}
-h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
-p{margin:0}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
-.lede{font-size:20px;color:var(--mut);max-width:620px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:4px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:16px;cursor:pointer;transition:background .15s,color .15s,transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn.p{background:var(--red);border-color:var(--red);color:#fff}
-.btn.p:hover{background:var(--red2);border-color:var(--red2)}
-.btn.lt{border-color:#fff;color:#fff}
-.btn.lt:hover{background:#fff;color:var(--ink)}
-.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-
-/* header */
-header{position:sticky;top:0;z-index:20;background:rgba(239,235,229,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;gap:28px;height:72px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:24px;letter-spacing:-.03em}
-.logo svg{width:34px;height:34px}
-.hd nav{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:15px}
-.hd nav a{text-decoration:none;opacity:.75}.hd nav a:hover{opacity:1}
-.hd .btn{min-height:44px;padding:0 18px}
-@media(max-width:860px){.hd nav{display:none}.hd .btn{margin-left:auto;white-space:nowrap}.hd .dk{display:none}}
-
-/* hero */
-.hero{padding-top:clamp(64px,10vw,128px);padding-bottom:clamp(56px,8vw,96px)}
-.hero h1{font-size:clamp(48px,8.4vw,112px);font-weight:900;letter-spacing:-.045em;max-width:12ch}
-.hero h1 em{font-style:normal;color:var(--red)}
-.hero .lede{margin-top:28px}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
-.vane{position:relative;aspect-ratio:1;max-width:380px;margin-left:auto;width:100%}
-.vane svg{width:100%;height:100%}
-.vane .arm{transform-origin:50% 50%;animation:swing 7s ease-in-out infinite}
-@keyframes swing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(6deg)}}
-@media(prefers-reduced-motion:reduce){.vane .arm{animation:none}}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.vane{max-width:220px;margin:0}}
-.chans{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-weight:700;color:var(--mut);font-size:15px}
-.chans span:first-child{color:var(--ink)}
-
-/* sections */
-section{padding:clamp(72px,9vw,120px) 0}
-.sec-hd{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
-.sec-hd .eyebrow{margin-bottom:14px}
-@media(max-width:860px){.sec-hd{grid-template-columns:1fr;gap:20px}}
-
-/* services */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink)}
-.svc>div{padding:32px 28px 36px 0;border-bottom:1px solid var(--line)}
-.svc>div:not(:nth-child(3n)){border-right:1px solid var(--line)}
-.svc>div:not(:nth-child(3n+1)){padding-left:28px}
-.svc .n{font-size:14px;font-weight:700;color:var(--red);margin-bottom:18px}
-.svc h3{margin-bottom:12px}
-.svc p{color:var(--mut);font-size:16px}
-@media(max-width:860px){.svc{grid-template-columns:1fr}.svc>div{padding:28px 0!important;border-right:0!important}}
-
-/* system band */
-.band{background:var(--dark);color:#eee9e2}
-.band .lede{color:#a39b91}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;border-top:2px solid #eee9e2}
-.steps>div{padding:28px 24px 0 0}
-.steps>div+div{padding-left:24px;border-left:1px solid #38332e}
-.steps .k{font-size:56px;font-weight:900;color:var(--red);letter-spacing:-.04em;line-height:1}
-.steps h3{margin:18px 0 10px}
-.steps p{color:#a39b91;font-size:16px}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps>div:nth-child(3){padding-left:0;border-left:0}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}.steps>div{padding-left:0!important;border-left:0!important}}
-
-/* pricing */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.plan{background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:32px;display:flex;flex-direction:column}
-.plan.hot{border:2px solid var(--ink);position:relative}
-.plan.hot::before{content:"Recommended";position:absolute;top:-13px;left:28px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:3px}
-.plan .for{color:var(--mut);font-size:15px;margin:8px 0 24px;min-height:48px}
-.price{font-size:48px;font-weight:900;letter-spacing:-.04em;line-height:1}
-.price small{font-size:17px;font-weight:700;letter-spacing:0;color:var(--mut)}
-.perf{margin-top:10px;font-weight:700;font-size:15px;color:var(--red);min-height:24px}
-.plan ul{list-style:none;padding:0;margin:24px 0 32px;flex:1}
-.plan li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative;font-size:16px}
-.plan li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
-.plan .btn{justify-content:center}
-.plan-pick{cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
-.plan.plan-pick:hover{border-color:var(--ink);transform:translateY(-2px)}
-.plan .btn{pointer-events:none}
-.sel-badge{display:none;position:absolute;top:-13px;right:24px;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:3px}
-.plan{position:relative}
-.plan.is-sel{border:2px solid var(--red);box-shadow:0 0 0 4px rgba(200,55,30,.14),0 18px 40px -18px rgba(21,19,18,.35);transform:translateY(-4px)}
-.plan.is-sel .sel-badge{display:block}
-.plan.is-sel .btn{background:var(--red);border-color:var(--red);color:#fff}
-.plan.hot.is-sel::before{display:none}
-.founding{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1.5px dashed var(--red);border-radius:6px;padding:18px 22px;margin-bottom:28px}
-.founding:hover{border-style:solid}
-.founding .f-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--red);padding:4px 10px;border-radius:3px}
-.founding .f-main{flex:1;min-width:240px;font-size:17px}
-.founding .f-cta{font-weight:700;color:var(--red)}
-.founding.is-sel{border:2px solid var(--red);background:#fff3ef;box-shadow:0 0 0 4px rgba(200,55,30,.14)}
-.founding.is-sel .f-cta::before{content:"✓ "}
-.founding.is-sel .f-cta{color:var(--ink)}
-.picked{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding:16px 20px;background:var(--ink);color:var(--bg);border-radius:6px;font-size:17px}
-.picked[hidden]{display:none}
-.cselect{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:4px;background:#fff;font:inherit;font-size:16px;color:var(--ink)}
-.note{margin-top:28px;color:var(--mut);font-size:15px;max-width:760px}
-@media(max-width:960px){.plans{grid-template-columns:1fr;max-width:560px}}
-
-/* aligned pricing explainer */
-.align{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:88px;padding-top:56px;border-top:1px solid var(--line)}
-.align h3{font-size:clamp(28px,3vw,38px);font-weight:900;letter-spacing:-.03em}
-.align p{color:var(--mut);margin-top:16px}
-.calc{background:var(--paper);border:1.5px solid var(--line);border-radius:6px;padding:28px}
-.calc label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
-.calc input[type=range]{width:100%;accent-color:var(--red)}
-.calc .row{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
-.calc .row b{font-variant-numeric:tabular-nums}
-.calc .row.t{font-size:18px;border-top:2px solid var(--ink)}
-.calc .tiny{font-size:13px;color:var(--mut);margin-top:12px}
-@media(max-width:860px){.align{grid-template-columns:1fr;gap:32px}}
-
-/* web design */
-.web{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
-.web-list{border-top:2px solid var(--ink)}
-.web-list>div{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.web-list h3{font-size:20px}
-.web-list .pr{font-weight:900;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
-.web-list p{grid-column:1/-1;color:var(--mut);font-size:16px}
-@media(max-width:860px){.web{grid-template-columns:1fr;gap:32px}}
-
-/* founder */
-.founder{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:start}
-.badge{width:200px;height:200px;border-radius:6px;background:var(--red);display:grid;place-items:center}
-.badge svg{width:120px;height:120px}
-.founder blockquote{margin:0;font-size:clamp(24px,2.8vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.25}
-.founder .who{margin-top:22px;color:var(--mut)}
-.founder .who b{color:var(--ink)}
-.founder .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
-.founder .facts b{display:block;font-size:17px;margin-bottom:4px}
-.founder .facts span{color:var(--mut);font-size:15px}
-@media(max-width:860px){.founder{grid-template-columns:1fr;gap:28px}.badge{width:96px;height:96px}.badge svg{width:60px;height:60px}.founder .facts{grid-template-columns:1fr}}
-
-/* faq */
-.faq{border-top:2px solid var(--ink);max-width:860px}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:19px;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:28px;font-weight:400;color:var(--red);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 0 24px;color:var(--mut);max-width:720px}
-
-/* audit form */
-.audit{background:var(--red);color:#fff}
-.audit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-.audit h2{color:#fff}
-.audit .lede{color:rgba(255,255,255,.86);margin-top:20px}
-.audit ul{margin:28px 0 0;padding:0;list-style:none}
-.audit li{padding:10px 0;border-top:1px solid rgba(255,255,255,.3);font-weight:700}
-.audit li:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
-form{background:var(--paper);color:var(--ink);border-radius:6px;padding:32px}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fld{display:block;margin-bottom:16px}
-.fld span{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
-.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;background:#fff;font:inherit;font-size:16px;color:var(--ink)}
-.fld textarea{min-height:110px;resize:vertical}
-.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--ink);outline:none}
-form .btn{width:100%;justify-content:center;margin-top:6px}
-form .fine{font-size:13px;color:var(--mut);margin-top:14px}
-.hp{position:absolute;left:-9999px}
-.ok{display:none;padding:28px 4px;text-align:left}
-.ok h3{font-size:26px;margin-bottom:10px}
-.ok p{color:var(--mut)}
-form.sent .fields{display:none}form.sent .ok{display:block}
-@media(max-width:860px){.audit-grid{grid-template-columns:1fr;gap:36px}.f2{grid-template-columns:1fr;gap:0}}
-
-footer{background:var(--dark);color:#a39b91;padding:56px 0 40px;font-size:15px}
-.ft{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
-footer .logo{color:#eee9e2}
-footer a{color:#eee9e2}
-footer .cols{display:flex;gap:48px;flex-wrap:wrap}
-footer .cols div{display:flex;flex-direction:column;gap:8px}
-footer .cols b{color:#eee9e2;margin-bottom:4px}
-footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
-.legal{margin-top:44px;padding-top:24px;border-top:1px solid #38332e;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-</style>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap hd">
-    <a class="logo" href="#top" aria-label="BrandVane home">
+    <a class="logo" href="index.html" aria-label="BrandVane home">
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#c8371e"/><path d="M18.5 45.5 L42 22" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M49.5 14.5 L46.4 28.4 L35.6 17.6 Z" fill="#fff"/><path d="M22.4 44.6 L19.4 41.6 L9.6 45.6 L13.2 49.2 L18.4 54.4 Z" fill="#fff"/><circle cx="31" cy="33" r="3.3" fill="#c8371e" stroke="#fff" stroke-width="2.4"/></svg>
       BrandVane
     </a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#how">How we work</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#web">Web design</a>
-      <a href="#faq">FAQ</a>
+    <nav id="mainnav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="how-we-work.html">How we work</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="web-design.html">Web design</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn p nav-cta" href="audit.html">Free growth audit</a>
     </nav>
-    <a class="btn p" href="#audit">Free <span class="dk">growth </span>audit</a>
+    <a class="btn p hd-cta" href="audit.html">Free <span class="dk">growth </span>audit</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main id="top">
-
+<main id="main">
 <div class="wrap hero">
   <div class="hero-grid">
     <div>
@@ -231,8 +48,8 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
       <h1 style="margin-top:18px">Point your brand toward <em>growth.</em></h1>
       <p class="lede">BrandVane runs paid acquisition, creative, web design, email and conversion as one system, so every dollar you spend is pulling in the same direction. One monthly price, with your ad spend included.</p>
       <div class="cta">
-        <a class="btn p" href="#audit">Get a free growth audit →</a>
-        <a class="btn" href="#pricing">See pricing</a>
+        <a class="btn p" href="audit.html">Get a free growth audit →</a>
+        <a class="btn" href="pricing.html">See pricing</a>
       </div>
     </div>
     <div class="vane" aria-hidden="true">
@@ -257,25 +74,20 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
     <span>Where we work:</span><span>Meta</span><span>Google</span><span>TikTok</span><span>Shopify</span><span>Klaviyo</span><span>Your website</span>
   </div>
 </div>
-
-<section id="services" style="padding-top:0">
+<section class="pillars">
   <div class="wrap">
     <div class="sec-hd">
-      <div><p class="eyebrow">What we do</p><h2>More than an ads agency.</h2></div>
-      <p class="lede">Ads only scale as far as the page they send people to, the offer on it and the emails that follow. We work on all of it, so growth doesn't stall at the checkout.</p>
+      <div><p class="eyebrow">Why BrandVane</p><h2>Growth without the guesswork.</h2></div>
+      <p class="lede">Most small businesses juggle an ad freelancer, a web person and a pile of separate bills. We bring it into one plan, one team and one monthly price.</p>
     </div>
-    <div class="svc">
-      <div><p class="n">01</p><h3>Paid acquisition</h3><p>Meta, Google and TikTok campaigns built around a target cost per customer that works for your margins, not vanity metrics.</p></div>
-      <div><p class="n">02</p><h3>Creative</h3><p>A steady pipeline of new ad concepts, hooks and formats, tested every week so you always know what's working and why.</p></div>
-      <div><p class="n">03</p><h3>Web design</h3><p>Fast, clean sites and landing pages built to turn visitors into customers, from a single page to a full Shopify store.</p></div>
-      <div><p class="n">04</p><h3>Email &amp; retention</h3><p>Welcome, abandoned-cart and post-purchase flows that bring customers back, so each one is worth more than their first order.</p></div>
-      <div><p class="n">05</p><h3>Conversion</h3><p>Offer, landing page and checkout improvements that lift the conversion rate, which makes every ad dollar go further.</p></div>
-      <div><p class="n">06</p><h3>Brand strategy</h3><p>Positioning, messaging and a look people remember, so you can stand out and charge what you're worth.</p></div>
+    <div class="pgrid">
+      <a class="pcard" href="pricing.html"><span class="pk">01</span><h3>Ads included, one price</h3><p>Your monthly plan covers the ad spend itself. No surprise bills from Meta or Google, ever.</p><span class="more">See pricing →</span></a>
+      <a class="pcard" href="services.html"><span class="pk">02</span><h3>Everything that drives growth</h3><p>Ads, creative, email, conversion and brand, run as one system instead of five vendors.</p><span class="more">Explore services →</span></a>
+      <a class="pcard" href="web-design.html"><span class="pk">03</span><h3>Websites that sell</h3><p>No website, or one that's holding you back? We design and build sites made to convert.</p><span class="more">Web design →</span></a>
     </div>
   </div>
 </section>
-
-<section id="how" class="band">
+<section class="band">
   <div class="wrap">
     <div class="sec-hd">
       <div><p class="eyebrow">How we work</p><h2>A clear system, start to scale.</h2></div>
@@ -287,264 +99,54 @@ footer .cols a{text-decoration:none;opacity:.8}footer .cols a:hover{opacity:1}
       <div><p class="k">3</p><h3>Test every week</h3><p>New creative and audiences go up each week. Winners get budget, losers get cut, and you get a plain-English update.</p></div>
       <div><p class="k">4</p><h3>Scale what works</h3><p>Once results hold, we raise spend step by step and extend into new channels, email and site improvements.</p></div>
     </div>
+    <p style="margin-top:40px"><a class="btn lt" href="how-we-work.html">See the full process →</a></p>
   </div>
 </section>
-
-<section id="pricing">
-  <div class="wrap">
-    <div class="sec-hd">
-      <div><p class="eyebrow">Pricing</p><h2>One price. Ads included.</h2></div>
-      <p class="lede">No separate ad bills and no surprise invoices from Meta or Google. You pay one monthly price, and we run and pay for your ads from it. Pick a plan to get started.</p>
-    </div>
-
-    <button type="button" class="founding plan-pick" data-plan="Founding client offer" aria-pressed="false">
-      <span class="f-tag">Founding client offer</span>
-      <span class="f-main"><b>$997/mo</b> for your first 90 days, with <b>$400 in ads included</b>. Open to our first 3 clients.</span>
-      <span class="f-cta">Select →</span>
-    </button>
-
-    <div class="plans" role="group" aria-label="Choose a plan">
-      <div class="plan plan-pick" data-plan="Starter" role="button" tabindex="0" aria-pressed="false">
-        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
-        <h3>Starter</h3>
-        <p class="for">For local businesses and brands getting ads off the ground.</p>
-        <p class="price">$1,250<small> /mo</small></p>
-        <p class="perf">Includes $500 in ad spend</p>
-        <ul>
-          <li>One ad platform (Meta or Google)</li>
-          <li>Account, page and tracking setup</li>
-          <li>4 new ad creatives every month</li>
-          <li>Weekly testing</li>
-          <li>Monthly report and call</li>
-        </ul>
-        <span class="btn">Choose Starter</span>
-      </div>
-      <div class="plan plan-pick hot" data-plan="Growth" role="button" tabindex="0" aria-pressed="false">
-        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
-        <h3>Growth</h3>
-        <p class="for">For businesses with a proven offer that want more customers every month.</p>
-        <p class="price">$2,250<small> /mo</small></p>
-        <p class="perf">Includes $1,000 in ad spend</p>
-        <ul>
-          <li>Meta and Google</li>
-          <li>8 new ad creatives every month</li>
-          <li>Email flows set up and managed</li>
-          <li>Landing page improvements</li>
-          <li>Weekly update, monthly strategy call</li>
-        </ul>
-        <span class="btn">Choose Growth</span>
-      </div>
-      <div class="plan plan-pick" data-plan="Scale" role="button" tabindex="0" aria-pressed="false">
-        <span class="sel-badge" aria-hidden="true">✓ Selected</span>
-        <h3>Scale</h3>
-        <p class="for">For established brands ready to grow across every channel.</p>
-        <p class="price">$3,950<small> /mo</small></p>
-        <p class="perf">Includes $2,000 in ad spend</p>
-        <ul>
-          <li>Meta, Google and TikTok</li>
-          <li>12+ new ad creatives every month</li>
-          <li>Landing pages, email and retention</li>
-          <li>Conversion and offer testing</li>
-          <li>Weekly update, bi-weekly strategy call</li>
-        </ul>
-        <span class="btn">Choose Scale</span>
-      </div>
-    </div>
-
-    <div class="picked" id="picked" hidden>
-      <span>You picked <b id="pickedName"></b>.</span>
-      <a class="btn p" href="#audit">Continue with this plan →</a>
-    </div>
-
-    <p class="note">Your ads run from an ad account set up just for your business, with spend capped at your plan's budget. You keep ownership of your page, website and customer data, and every report shows exactly what was spent.</p>
-
-    <div class="align">
-      <div>
-        <p class="eyebrow">Want to spend more on ads?</p>
-        <h3 style="margin-top:14px">Add budget any month.</h3>
-        <p>Every plan includes an ad budget. When you're ready to grow faster, add more and we pass it straight through to the ads, plus a 15% management fee on the extra. Move the slider to see your monthly total.</p>
-      </div>
-      <div class="calc" aria-live="polite">
-        <label for="cplan">Plan</label>
-        <select id="cplan" class="cselect">
-          <option value="1250|500">Starter ($1,250, $500 ads included)</option>
-          <option value="2250|1000" selected>Growth ($2,250, $1,000 ads included)</option>
-          <option value="3950|2000">Scale ($3,950, $2,000 ads included)</option>
-        </select>
-        <label for="extra" style="margin-top:18px">Extra ad budget: <span id="ev"></span></label>
-        <input type="range" id="extra" min="0" max="10000" step="250" value="0">
-        <div style="margin-top:18px">
-          <div class="row"><span>Plan price</span><b id="pp"></b></div>
-          <div class="row"><span>Extra ad budget</span><b id="xb"></b></div>
-          <div class="row"><span>Management fee on extra (15%)</span><b id="xf"></b></div>
-          <div class="row t"><span>Your monthly total</span><b id="tot"></b></div>
-          <div class="row"><span>Total going into ads</span><b id="ads"></b></div>
-        </div>
-        <p class="tiny">Final terms are agreed in writing before we start.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="web" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap web">
+<section class="teaser">
+  <div class="wrap teaser-in">
     <div>
-      <p class="eyebrow">Web design</p>
-      <h2 style="margin-top:14px">A website that sells.</h2>
-      <p class="lede" style="margin-top:22px">No website, or one that's slow and out of date? We design and build sites made to turn visitors into customers, and we can run the ads that bring people to them.</p>
-      <div class="cta"><a class="btn p" href="#audit">Ask about a website →</a></div>
+      <p class="eyebrow">Pricing</p>
+      <h2>Plans from $1,250 a month, ads included.</h2>
+      <p class="lede">Starter, Growth and Scale plans each include a real ad budget. Our first three clients can start with the founding offer: $997 a month for 90 days, with $400 in ads included.</p>
+      <div class="cta"><a class="btn p" href="pricing.html">Compare plans →</a><a class="btn" href="audit.html?plan=Founding%20client%20offer">Claim a founding spot</a></div>
     </div>
-    <div class="web-list">
-      <div><h3>Landing page</h3><span class="pr">From $1,500</span><p>One focused, high-converting page for an offer, product or campaign.</p></div>
-      <div><h3>Local business website</h3><span class="pr">From $2,500</span><p>A fast, mobile-friendly site with services, reviews, booking and local search basics.</p></div>
-      <div><h3>Shopify store</h3><span class="pr">From $4,000</span><p>Store design and setup, product pages, checkout and email capture.</p></div>
-      <div><h3>Brand refresh + website</h3><span class="pr">From $6,000</span><p>New logo and look, messaging, and a full website to match.</p></div>
-      <div><h3>Site care</h3><span class="pr">From $500/mo</span><p>Updates, speed and security checks, and ongoing page improvements.</p></div>
+    <div class="tstack" aria-hidden="true">
+      <div class="tcard"><b>Starter</b><span>$1,250/mo</span><i>$500 ads included</i></div>
+      <div class="tcard hot"><b>Growth</b><span>$2,250/mo</span><i>$1,000 ads included</i></div>
+      <div class="tcard"><b>Scale</b><span>$3,950/mo</span><i>$2,000 ads included</i></div>
     </div>
   </div>
 </section>
 
-<section id="about">
-  <div class="wrap founder">
-    <div class="badge" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M18.5 45.5 L42 22" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M49.5 14.5 L46.4 28.4 L35.6 17.6 Z" fill="#fff"/><path d="M22.4 44.6 L19.4 41.6 L9.6 45.6 L13.2 49.2 L18.4 54.4 Z" fill="#fff"/><circle cx="31" cy="33" r="3.3" fill="#c8371e" stroke="#fff" stroke-width="2.4"/></svg></div>
-    <div>
-      <p class="eyebrow" style="margin-bottom:18px">Why BrandVane</p>
-      <blockquote>“I treat your marketing budget the way a trader treats capital: set the risk up front, test small, and only scale what the numbers prove.”</blockquote>
-      <p class="who"><b>Mason</b>, Founder. Mason trades futures and options, where discipline with numbers and risk is everything. He brings that same approach to growing brands.</p>
-      <div class="facts">
-        <div><b>You work with the founder</b><span>No hand-offs to junior account managers.</span></div>
-        <div><b>Numbers first</b><span>Every decision ties back to your cost per customer and profit.</span></div>
-        <div><b>Plain-English updates</b><span>You always know what we tested, what worked and what's next.</span></div>
-      </div>
-    </div>
+<section class="next">
+  <div class="wrap next-in">
+    <a class="next-link" href="services.html">
+      <span class="eyebrow">Next</span>
+      <span class="nl-t">What we do <span class="arr" aria-hidden="true">→</span></span>
+      <span class="nl-s">Six services, one growth system.</span>
+    </a>
+    <div class="next-cta"><p>Ready to see where your growth is hiding?</p><a class="btn p" href="audit.html">Get a free growth audit →</a></div>
   </div>
 </section>
-
-<section id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-hd" style="margin-bottom:36px">
-      <div><p class="eyebrow">FAQ</p><h2>Questions, answered.</h2></div>
-    </div>
-    <div class="faq">
-      <details><summary>What's in the free growth audit?</summary><p>We look at your ads, website, offer and email, then send you a short written plan with the three biggest opportunities we see and what we'd do first. There's no cost and no obligation.</p></details>
-      <details><summary>What kinds of businesses do you work with?</summary><p>Ecommerce and Shopify brands, local service businesses, and finance and trading education companies. If you sell something people want and you're ready to grow, we're happy to take a look.</p></details>
-      <details><summary>Who pays for the ads?</summary><p>We do, out of your monthly price. Every plan includes an ad budget, so there are no separate bills from Meta, Google or TikTok. Your ads run from an ad account set up just for your business, and your reports show exactly what was spent.</p></details>
-      <details><summary>Can I spend more on ads?</summary><p>Yes. Add any amount of extra ad budget in a given month. We pass it straight through to your ads and add a 15% management fee on the extra only. You can raise or lower it month to month.</p></details><details><summary>Is there a long contract?</summary><p>Plans are billed monthly, at the start of each month. We'll agree the details in writing before we start, including how much notice either side gives to stop.</p></details>
-      <details><summary>How fast can we launch?</summary><p>Most accounts launch within about two weeks of kickoff. That covers tracking, account access, creative and a full pre-launch checklist.</p></details>
-      <details><summary>Can you build my website too?</summary><p>Yes. We design and build landing pages, local business sites and Shopify stores, and we can run the ads that send people to them. See web design pricing above.</p></details>
-    </div>
-  </div>
-</section>
-
-<section id="audit" class="audit">
-  <div class="wrap audit-grid">
-    <div>
-      <p class="eyebrow" style="color:#fff;opacity:.85">Free growth audit</p>
-      <h2 style="margin-top:14px">See where your growth is hiding.</h2>
-      <p class="lede">Tell us a little about your business. Within two business days you'll get a short plan with the three biggest opportunities we see.</p>
-      <ul>
-        <li>Ads: what to cut, keep and scale</li>
-        <li>Website: what's costing you sales</li>
-        <li>Offer and email: quick wins</li>
-      </ul>
-      <p style="margin-top:28px">Prefer email? <a href="mailto:mason@brandvane.marketing" style="font-weight:700;color:#fff">mason@brandvane.marketing</a></p>
-    </div>
-    <form name="audit" method="POST" data-netlify="true" netlify-honeypot="company_site" id="auditForm">
-      <input type="hidden" name="form-name" value="audit">
-      <p class="hp"><label>Leave this empty <input name="company_site" tabindex="-1" autocomplete="off"></label></p>
-      <div class="fields">
-        <div class="f2">
-          <label class="fld"><span>Your name</span><input name="name" required autocomplete="name"></label>
-          <label class="fld"><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
-        </div>
-        <div class="f2">
-          <label class="fld"><span>Business name</span><input name="business" required autocomplete="organization"></label>
-          <label class="fld"><span>Website <small style="font-weight:400;color:var(--mut)">(if you have one)</small></span><input name="website" autocomplete="url" placeholder="yourbrand.com"></label>
-        </div>
-        <div class="f2">
-          <label class="fld"><span>Monthly ad spend</span>
-            <select name="ad_spend">
-              <option>Not running ads yet</option><option>Under $2,000</option><option>$2,000–$10,000</option><option>$10,000–$50,000</option><option>$50,000+</option>
-            </select></label>
-          <label class="fld"><span>Most interested in</span>
-            <select name="interest">
-              <option>Paid ads</option><option>A new website</option><option>Email and retention</option><option>Full growth plan</option><option>Not sure yet</option>
-            </select></label>
-        </div>
-        <label class="fld"><span>Plan you're interested in</span>
-          <select name="plan" id="planSel">
-            <option>Not sure yet</option><option>Founding client offer</option><option>Starter</option><option>Growth</option><option>Scale</option><option>Website project</option>
-          </select></label>
-        <label class="fld"><span>What would you like to grow? <small style="font-weight:400;color:var(--mut)">(optional)</small></span><textarea name="goals" placeholder="Example: we sell skincare on Shopify, spend about $5k/mo on Meta and want to double sales without losing money on ads."></textarea></label>
-        <button class="btn p" type="submit">Request my free audit →</button>
-        <p class="fine">We'll only use this to prepare your audit and reply to you. See our <a href="privacy.html">privacy policy</a>.</p>
-      </div>
-      <div class="ok" role="status">
-        <h3>Got it, thank you.</h3>
-        <p>Your audit request is in. You'll hear from Mason at mason@brandvane.marketing within two business days.</p>
-      </div>
-    </form>
-  </div>
-</section>
-
 </main>
 
 <footer>
   <div class="wrap">
     <div class="ft">
       <div>
-        <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true" style="width:30px;height:30px"><rect width="64" height="64" rx="15" fill="#c8371e"/><path d="M18.5 45.5 L42 22" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M49.5 14.5 L46.4 28.4 L35.6 17.6 Z" fill="#fff"/><path d="M22.4 44.6 L19.4 41.6 L9.6 45.6 L13.2 49.2 L18.4 54.4 Z" fill="#fff"/><circle cx="31" cy="33" r="3.3" fill="#c8371e" stroke="#fff" stroke-width="2.4"/></svg>BrandVane</a>
+        <a class="logo" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" style="width:30px;height:30px"><rect width="64" height="64" rx="15" fill="#c8371e"/><path d="M18.5 45.5 L42 22" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/><path d="M49.5 14.5 L46.4 28.4 L35.6 17.6 Z" fill="#fff"/><path d="M22.4 44.6 L19.4 41.6 L9.6 45.6 L13.2 49.2 L18.4 54.4 Z" fill="#fff"/><circle cx="31" cy="33" r="3.3" fill="#c8371e" stroke="#fff" stroke-width="2.4"/></svg>BrandVane</a>
         <p style="margin-top:14px;max-width:320px">A marketing and brand scaling firm.</p>
       </div>
       <div class="cols">
-        <div><b>Firm</b><a href="#services">Services</a><a href="#how">How we work</a><a href="#pricing">Pricing</a><a href="#web">Web design</a></div>
-        <div><b>Contact</b><a href="mailto:mason@brandvane.marketing">mason@brandvane.marketing</a><a href="#audit">Free growth audit</a></div>
+        <div><b>Firm</b><a href="services.html">Services</a><a href="how-we-work.html">How we work</a><a href="pricing.html">Pricing</a><a href="web-design.html">Web design</a></div>
+        <div><b>Company</b><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a></div>
+        <div><b>Contact</b><a href="mailto:mason@brandvane.marketing">mason@brandvane.marketing</a><a href="audit.html">Free growth audit</a></div>
       </div>
     </div>
     <div class="legal"><span>© <span id="yr">2026</span> BrandVane. All rights reserved.</span><a href="privacy.html">Privacy policy</a></div>
   </div>
 </footer>
 
-<script>
-(function(){
-  var f=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
-  var cp=document.getElementById('cplan'),ex=document.getElementById('extra');
-  function upd(){var v=cp.value.split('|'),price=+v[0],incl=+v[1],x=+ex.value,fee=x*0.15;
-    document.getElementById('ev').textContent=f(x);document.getElementById('pp').textContent=f(price);
-    document.getElementById('xb').textContent=f(x);document.getElementById('xf').textContent=f(fee);
-    document.getElementById('tot').textContent=f(price+x+fee);document.getElementById('ads').textContent=f(incl+x)}
-  cp.addEventListener('change',upd);ex.addEventListener('input',upd);upd();
-
-  var picks=document.querySelectorAll('.plan-pick'),bar=document.getElementById('picked'),
-      nm=document.getElementById('pickedName'),sel=document.getElementById('planSel');
-  var calcMap={Starter:'1250|500',Growth:'2250|1000',Scale:'3950|2000'};
-  function choose(el){
-    picks.forEach(function(p){var on=p===el;p.classList.toggle('is-sel',on);p.setAttribute('aria-pressed',on?'true':'false')});
-    var name=el.getAttribute('data-plan');nm.textContent=name;bar.hidden=false;
-    if(sel)sel.value=name;
-    if(calcMap[name]){cp.value=calcMap[name];upd()}
-  }
-  picks.forEach(function(p){
-    p.addEventListener('click',function(){choose(p)});
-    p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(p)}});
-  });
-  document.getElementById('yr').textContent=new Date().getFullYear();
-
-  var form=document.getElementById('auditForm');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var btn=form.querySelector('button');btn.disabled=true;btn.textContent='Sending…';
-    var data=new URLSearchParams(new FormData(form)).toString();
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data})
-      .then(function(r){if(!r.ok)throw 0;form.classList.add('sent')})
-      .catch(function(){
-        // Fallback when the site isn't on Netlify yet: open an email with the details filled in.
-        var fd=new FormData(form),lines=[];fd.forEach(function(v,k){if(k!=='form-name'&&k!=='company_site'&&v)lines.push(k.replace('_',' ')+': '+v)});
-        location.href='mailto:mason@brandvane.marketing?subject='+encodeURIComponent('Free growth audit request')+'&body='+encodeURIComponent(lines.join('\n'));
-        btn.disabled=false;btn.textContent='Request my free audit →';
-      });
-  });
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>
